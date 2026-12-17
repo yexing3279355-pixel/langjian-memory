@@ -1,0 +1,12 @@
+{
+  "name": "langjian-memory",
+  "private": true,
+  "version": "0.3.1",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test tests/memory.test.mjs",
+    "smoke": "node tests/codex-smoke.mjs"
+  }
+}
